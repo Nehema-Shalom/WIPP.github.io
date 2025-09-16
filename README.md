@@ -2,7 +2,7 @@ WARRIORS IN PINK💗
 
 
 
-"You are strong, you are loved, you are beautiful, you are worthy, and you are not alone."
+"Survivors Have Scars,Victims Have Graves"
 
 
 PROJECT OVERVIEW
@@ -32,9 +32,11 @@ HOW TO VIEW MY PROJECT
 
 You can view the live, deployed version of the website here:
 
+https://nehema-shalom.github.io/WIPP.github.io/
 
 
-To run the project locally, simply clone this repository and open the index.html file in your web browser.
+
+-To run the project locally, simply clone this repository and open the index.html file in your web browser.
 
 REFLECTIONS AND FUTURE IMPROVEMENTS
 
@@ -43,11 +45,11 @@ This assignment was an opportunity to combine technical skills with a socially c
 
 Future improvements could include:
 
-Adding a more dynamic contact form with server-side processing.
+1)Adding a more dynamic contact form with server-side processing.
 
-Implementing a blog section for regular content updates.
+2)Implementing a blog section for regular content updates.
 
-Integrating a more robust backend for user accounts and secure data handling.
+3)Integrating a more robust backend for user accounts and secure data handling.
 
 Author
 [Nehema Shalom]
